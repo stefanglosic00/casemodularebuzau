@@ -106,7 +106,7 @@ export function TriangleRevealHero() {
       <div className="absolute inset-x-0 top-0 -z-[6]">
         <Image
           src="/images/triangular-wooden-two-storey-house-in-the-north-of-2026-01-06-10-21-26-utc (1).jpg"
-          alt="Casă A-Frame din lemn realizată de Construcții Durabile"
+          alt="Casă A-Frame din lemn realizată de Case Modulare Buzau"
           width={3000}
           height={6000}
           priority

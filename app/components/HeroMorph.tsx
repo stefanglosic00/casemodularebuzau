@@ -131,7 +131,7 @@ export function HeroMorph() {
               ref={dockRef}
               className="h-9 w-9 rounded-md border border-[rgb(142_163_181/0.35)] bg-[rgb(15_27_45/0.95)] md:h-11 md:w-11"
             />
-            <span className="font-display text-sm md:text-base">Constructii Durabile</span>
+            <span className="font-display text-sm md:text-base">Case Modulare Buzau</span>
           </div>
           <nav aria-label="Navigare principală" className="hidden gap-7 text-sm md:flex">
             <a href="#modele">Modele</a>
@@ -205,7 +205,7 @@ export function HeroMorph() {
           <Image
             ref={photoRef}
             src="/images/aframe-hero.webp"
-            alt="A-Frame Constructii Durabile"
+            alt="A-Frame Case Modulare Buzau"
             fill
             priority
             sizes="(max-width: 1024px) 88vw, 60vw"

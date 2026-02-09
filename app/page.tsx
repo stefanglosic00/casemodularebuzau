@@ -15,11 +15,11 @@ export default function Home() {
   const localBusinessJsonLd = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    name: "Constructii Durabile",
+    name: "Case Modulare Buzau",
     description:
       "Cabane A-Frame, case din lemn, terase și foișoare. Proiectare și execuție în România.",
     areaServed: "România",
-    telephone: "+40 700 000 000",
+    telephone: "+40 720 088 880",
     url: "https://example.com",
     image: "/images/aframe-hero.webp",
     serviceType: [

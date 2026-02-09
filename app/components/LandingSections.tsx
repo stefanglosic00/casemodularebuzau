@@ -36,7 +36,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 border-b border-[rgb(142_163_181/0.3)] bg-[rgb(238_246_251/0.88)] backdrop-blur-md">
       <div className="mx-auto flex h-18 max-w-7xl items-center justify-between px-6 md:px-10">
-        <span className="font-display text-lg tracking-wide">Constructii Durabile</span>
+        <span className="font-display text-lg tracking-wide">Case Modulare Buzau</span>
         <nav aria-label="Navigare principală" className="hidden gap-7 text-sm md:flex">
           <a href="#modele">Modele</a>
           <a href="#proces">Proces</a>
@@ -174,7 +174,7 @@ export function ProofChips() {
     <section className="noise-overlay bg-[var(--slate-900)] px-4 py-18 text-white md:px-10 md:py-24">
       <div className="mx-auto max-w-7xl">
         <p className="mb-3 text-sm tracking-[0.2em] text-[var(--glacier-200)] uppercase">
-          De ce Constructii Durabile
+          De ce Case Modulare Buzau
         </p>
         <h2 className="font-display max-w-3xl text-3xl leading-tight md:text-5xl">
           Nu vindem doar formă. Livrăm structură corectă, executată cu disciplină.
@@ -242,6 +242,9 @@ export function ContactCTA() {
         <h2 className="font-display max-w-2xl text-2xl leading-tight md:text-5xl">
           Spune-ne terenul, bugetul și ideea. Noi revenim cu o propunere corectă.
         </h2>
+        <p className="mt-4 text-sm text-[var(--ink-950)]/75">
+          Contact rapid: <a href="tel:+40720088880" className="underline decoration-[var(--oak-500)]">+4 0720 088 880</a>
+        </p>
         <form className="mt-6 grid gap-3 md:mt-8 md:gap-4 md:grid-cols-2">
           <label className="text-sm">
             Nume
@@ -280,7 +283,7 @@ export function Footer() {
     <footer className="border-t border-[rgb(142_163_181/0.3)] bg-[rgb(15_27_45/0.98)] px-6 py-10 text-[var(--glacier-200)] md:px-10">
       <div className="mx-auto grid max-w-7xl gap-8 md:grid-cols-3">
         <div>
-          <p className="font-display text-xl text-white">Constructii Durabile</p>
+          <p className="font-display text-xl text-white">Case Modulare Buzau</p>
           <p className="mt-2 text-sm text-[var(--glacier-200)]/80">Cabane A-Frame, case din lemn, terase și foișoare.</p>
         </div>
         <div>

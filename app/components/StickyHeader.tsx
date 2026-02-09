@@ -23,7 +23,7 @@ export function StickyHeader() {
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 md:px-10">
         <div className="flex items-center gap-3">
           <div className="h-10 w-10 rounded-xl border border-[rgb(142_163_181/0.35)] bg-white/45" />
-          <span className="font-display text-xs md:text-base">Construcții Durabile</span>
+          <span className="font-display text-xs md:text-base">Case Modulare Buzau</span>
         </div>
         <nav className="hidden gap-5 text-sm text-[var(--ink-950)]/75 md:flex">
           <a href="#modele">Modele</a>

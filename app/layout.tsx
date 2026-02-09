@@ -15,14 +15,14 @@ const sora = Sora({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://constructiidurabile.ro"),
+  metadataBase: new URL("https://casemodularebuzau.ro"),
   title:
-    "Constructii Durabile – Cabane A-Frame, Case din Lemn, Terase & Foișoare",
+    "Case Modulare Buzau – Cabane A-Frame, Case din Lemn, Terase & Foișoare",
   description:
-    "Constructii Durabile proiectează și execută cabane A-Frame, case din lemn, terase și foișoare. Structuri corect executate, izolație pe straturi, montaj atent și garanție.",
+    "Case Modulare Buzau proiectează și execută cabane A-Frame, case din lemn, terase și foișoare. Structuri corect executate, izolație pe straturi, montaj atent și garanție.",
   openGraph: {
     title:
-      "Constructii Durabile – Cabane A-Frame, Case din Lemn, Terase & Foișoare",
+      "Case Modulare Buzau – Cabane A-Frame, Case din Lemn, Terase & Foișoare",
     description:
       "Proiectare + execuție pentru cabane A-Frame, case din lemn, terase și foișoare. Durabilitate, detalii curate și garanție.",
     locale: "ro_RO",
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
         url: "/images/aframe-hero.webp",
         width: 1200,
         height: 630,
-        alt: "Cabana A-Frame Constructii Durabile",
+        alt: "Cabana A-Frame Case Modulare Buzau",
       },
     ],
   },
